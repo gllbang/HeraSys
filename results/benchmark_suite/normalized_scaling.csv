@@ -1,0 +1,73 @@
+category,group,comparison,metric,c6,c30,c100,c300,geomean,cv_pct
+cross_workflow,LangGraph,RAG w/o Rerank / RAG w/ Rerank,P95,0.8826,1.2399,0.9069,1.0456,1.0093,13.94
+cross_workflow,LangGraph,RAG w/o Rerank / RAG w/ Rerank,P99,0.8791,1.3222,0.882,1.0927,1.0288,17.48
+cross_workflow,LangGraph,RAG w/o Rerank / RAG w/ Rerank,Avg,0.6667,1.0233,0.8089,0.9116,0.8422,15.42
+cross_workflow,LangGraph,Web Search / RAG w/ Rerank,P95,0.9776,1.9358,1.8056,1.4779,1.4991,23.87
+cross_workflow,LangGraph,Web Search / RAG w/ Rerank,P99,0.9805,2.0713,1.7328,1.4789,1.5104,25.42
+cross_workflow,LangGraph,Web Search / RAG w/ Rerank,Avg,1.0892,1.8649,2.0523,1.4874,1.578,22.76
+cross_workflow,LangGraph,Mixed Workload / RAG w/ Rerank,P95,0.988,1.6385,1.4788,1.1854,1.2979,19.09
+cross_workflow,LangGraph,Mixed Workload / RAG w/ Rerank,P99,0.9947,1.687,1.4811,1.1655,1.3046,20.21
+cross_workflow,LangGraph,Mixed Workload / RAG w/ Rerank,Avg,0.8884,1.2599,1.1147,1.2179,1.1103,12.84
+cross_workflow,LlamaIndex,RAG w/o Rerank / RAG w/ Rerank,P95,0.8657,0.9268,0.8988,0.9241,0.9035,2.72
+cross_workflow,LlamaIndex,RAG w/o Rerank / RAG w/ Rerank,P99,0.8664,0.9417,0.9352,0.9554,0.924,3.72
+cross_workflow,LlamaIndex,RAG w/o Rerank / RAG w/ Rerank,Avg,0.6652,0.8288,0.7949,0.8859,0.7894,10.21
+cross_workflow,LlamaIndex,Web Search / RAG w/ Rerank,P95,0.9761,2.1532,1.8313,1.4559,1.5386,27.34
+cross_workflow,LlamaIndex,Web Search / RAG w/ Rerank,P99,0.9726,2.2126,1.7897,1.4638,1.5409,28.18
+cross_workflow,LlamaIndex,Web Search / RAG w/ Rerank,Avg,1.0939,1.9268,1.934,1.4736,1.5655,21.78
+cross_workflow,LlamaIndex,Mixed Workload / RAG w/ Rerank,P95,0.9852,1.6567,1.7732,1.3306,1.4008,21.37
+cross_workflow,LlamaIndex,Mixed Workload / RAG w/ Rerank,P99,0.9805,1.7032,1.7468,1.3433,1.4069,21.46
+cross_workflow,LlamaIndex,Mixed Workload / RAG w/ Rerank,Avg,0.8847,1.2782,1.5685,1.2517,1.2207,19.48
+cross_workflow,Ayo,RAG w/o Rerank / RAG w/ Rerank,P95,0.8743,0.7758,0.9034,0.9496,0.8734,7.27
+cross_workflow,Ayo,RAG w/o Rerank / RAG w/ Rerank,P99,0.8782,0.7789,0.8491,0.9521,0.8623,7.18
+cross_workflow,Ayo,RAG w/o Rerank / RAG w/ Rerank,Avg,0.667,0.7827,0.8011,0.9084,0.7851,10.84
+cross_workflow,Ayo,Web Search / RAG w/ Rerank,P95,0.9981,1.5668,1.5587,1.489,1.3803,16.81
+cross_workflow,Ayo,Web Search / RAG w/ Rerank,P99,0.9997,1.524,1.5832,1.5029,1.3798,16.71
+cross_workflow,Ayo,Web Search / RAG w/ Rerank,Avg,1.111,1.6887,1.3975,1.4141,1.3876,14.57
+cross_workflow,Ayo,Mixed Workload / RAG w/ Rerank,P95,1.0037,1.5687,1.0889,1.0245,1.1513,19.76
+cross_workflow,Ayo,Mixed Workload / RAG w/ Rerank,P99,1.0038,1.6897,1.0395,1.0123,1.1558,24.52
+cross_workflow,Ayo,Mixed Workload / RAG w/ Rerank,Avg,0.889,1.1566,0.9117,1.0059,0.9854,10.62
+cross_workflow,HeraSys,RAG w/o Rerank / RAG w/ Rerank,P95,0.8844,0.846,0.9157,0.933,0.8941,3.7
+cross_workflow,HeraSys,RAG w/o Rerank / RAG w/ Rerank,P99,0.8859,0.8407,0.9852,0.9377,0.9108,5.95
+cross_workflow,HeraSys,RAG w/o Rerank / RAG w/ Rerank,Avg,0.667,0.6938,0.8614,0.8717,0.7678,12.1
+cross_workflow,HeraSys,Web Search / RAG w/ Rerank,P95,0.9853,1.2596,1.3572,1.3536,1.2288,12.23
+cross_workflow,HeraSys,Web Search / RAG w/ Rerank,P99,0.992,1.2773,1.3917,1.3579,1.2439,12.54
+cross_workflow,HeraSys,Web Search / RAG w/ Rerank,Avg,1.1227,1.1458,1.2067,1.2112,1.171,3.27
+cross_workflow,HeraSys,Mixed Workload / RAG w/ Rerank,P95,0.9847,0.9786,0.8664,0.9794,0.9509,5.21
+cross_workflow,HeraSys,Mixed Workload / RAG w/ Rerank,P99,0.9843,0.9833,0.86,0.9713,0.9482,5.48
+cross_workflow,HeraSys,Mixed Workload / RAG w/ Rerank,Avg,0.8596,0.8656,0.8269,0.9556,0.8757,5.45
+cross_system,RAG w/ Rerank,LangGraph / LlamaIndex,P95,0.9922,1.0083,0.9791,0.9907,0.9925,1.05
+cross_system,RAG w/ Rerank,LangGraph / LlamaIndex,P99,0.9912,1.0048,0.985,0.9982,0.9948,0.74
+cross_system,RAG w/ Rerank,LangGraph / LlamaIndex,Avg,1.0035,0.9857,0.9771,0.9894,0.9889,0.96
+cross_system,RAG w/ Rerank,Ayo / LlamaIndex,P95,0.9657,0.9499,0.9849,0.9694,0.9674,1.29
+cross_system,RAG w/ Rerank,Ayo / LlamaIndex,P99,0.9629,0.9963,1.0037,0.9696,0.983,1.75
+cross_system,RAG w/ Rerank,Ayo / LlamaIndex,Avg,0.9766,0.8834,0.9856,0.9602,0.9506,4.24
+cross_system,RAG w/ Rerank,HeraSys / LlamaIndex,P95,0.9943,0.6916,0.9088,0.8897,0.8635,12.73
+cross_system,RAG w/ Rerank,HeraSys / LlamaIndex,P99,0.9913,0.7019,0.8833,0.9028,0.8631,12.09
+cross_system,RAG w/ Rerank,HeraSys / LlamaIndex,Avg,0.8721,0.6774,0.8176,0.8234,0.7941,9.1
+cross_system,RAG w/o Rerank,LangGraph / LlamaIndex,P95,1.0114,1.349,0.9879,1.121,1.1087,12.79
+cross_system,RAG w/o Rerank,LangGraph / LlamaIndex,P99,1.0057,1.4107,0.929,1.1416,1.1076,16.34
+cross_system,RAG w/o Rerank,LangGraph / LlamaIndex,Avg,1.0057,1.217,0.9943,1.0181,1.055,8.66
+cross_system,RAG w/o Rerank,Ayo / LlamaIndex,P95,0.9752,0.7952,0.99,0.9961,0.9352,8.89
+cross_system,RAG w/o Rerank,Ayo / LlamaIndex,P99,0.976,0.8241,0.9113,0.9663,0.9174,6.56
+cross_system,RAG w/o Rerank,Ayo / LlamaIndex,Avg,0.9793,0.8342,0.9933,0.9847,0.9455,6.94
+cross_system,RAG w/o Rerank,HeraSys / LlamaIndex,P95,1.0157,0.6314,0.9259,0.8982,0.8546,16.51
+cross_system,RAG w/o Rerank,HeraSys / LlamaIndex,P99,1.0137,0.6266,0.9305,0.8861,0.8507,16.74
+cross_system,RAG w/o Rerank,HeraSys / LlamaIndex,Avg,0.8746,0.567,0.886,0.8102,0.7724,16.42
+cross_system,Web Search,LangGraph / LlamaIndex,P95,0.9937,0.9065,0.9653,1.0057,0.967,3.96
+cross_system,Web Search,LangGraph / LlamaIndex,P99,0.9992,0.9406,0.9537,1.0085,0.9751,2.96
+cross_system,Web Search,LangGraph / LlamaIndex,Avg,0.9992,0.9541,1.0369,0.9987,0.9968,2.94
+cross_system,Web Search,Ayo / LlamaIndex,P95,0.9874,0.6913,0.8383,0.9914,0.8679,14.11
+cross_system,Web Search,Ayo / LlamaIndex,P99,0.9897,0.6862,0.8879,0.9955,0.8802,14.06
+cross_system,Web Search,Ayo / LlamaIndex,Avg,0.9918,0.7742,0.7122,0.9215,0.8426,13.15
+cross_system,Web Search,HeraSys / LlamaIndex,P95,1.0037,0.4046,0.6736,0.8272,0.6897,30.23
+cross_system,Web Search,HeraSys / LlamaIndex,P99,1.011,0.4052,0.6868,0.8375,0.6967,30.25
+cross_system,Web Search,HeraSys / LlamaIndex,Avg,0.895,0.4028,0.5102,0.6768,0.594,29.91
+cross_system,Mixed Workload,LangGraph / LlamaIndex,P95,0.995,0.9973,0.8166,0.8827,0.9196,8.33
+cross_system,Mixed Workload,LangGraph / LlamaIndex,P99,1.0056,0.9952,0.8352,0.8661,0.9224,8.19
+cross_system,Mixed Workload,LangGraph / LlamaIndex,Avg,1.0077,0.9716,0.6944,0.9627,0.8995,13.76
+cross_system,Mixed Workload,Ayo / LlamaIndex,P95,0.9839,0.8995,0.6048,0.7464,0.795,17.96
+cross_system,Mixed Workload,Ayo / LlamaIndex,P99,0.9859,0.9884,0.5973,0.7307,0.8076,20.39
+cross_system,Mixed Workload,Ayo / LlamaIndex,Avg,0.9814,0.7994,0.5729,0.7717,0.7674,18.53
+cross_system,Mixed Workload,HeraSys / LlamaIndex,P95,0.9938,0.4086,0.4441,0.6549,0.5862,37.21
+cross_system,Mixed Workload,HeraSys / LlamaIndex,P99,0.9952,0.4052,0.4349,0.6527,0.5817,37.9
+cross_system,Mixed Workload,HeraSys / LlamaIndex,Avg,0.8473,0.4587,0.431,0.6286,0.5697,28.07

@@ -1,0 +1,11 @@
+{
+  "source_sha256": "9f2ea932112906844e415190091f384c999d6963c4bb38297cc38cb0f46aef76",
+  "corpus_sha256": "634543cee77a992613bbf32d0aa4863659dffd064c405f062454400aa80aea3f",
+  "index_tar_sha256": "d332f54d40e4900c51a54d4c5312419a09c18ccc3f6658fbd977a56a29c24ffe",
+  "records": 1000,
+  "candidates_per_query": 12,
+  "retrieval": "Lucene BM25 top-k from MS MARCO v1 passage corpus",
+  "source_url": "https://huggingface.co/datasets/microsoft/ms_marco/resolve/main/v1.1/validation-00000-of-00001.parquet",
+  "corpus_url": "https://huggingface.co/datasets/Tevatron/msmarco-passage-corpus/resolve/main/corpus.jsonl.gz",
+  "index_url": "https://huggingface.co/datasets/castorini/prebuilt-indexes-msmarco-v1/resolve/main/passage/original/lucene-inverted/tf/lucene-inverted.msmarco-v1-passage-slim.20221004.252b5e.tar.gz"
+}

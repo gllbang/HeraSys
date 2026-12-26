@@ -1,0 +1,65 @@
+{
+  "datasets": {
+    "rag": {
+      "path": "data/msmarco_validation_bm25_top12.jsonl",
+      "sha256": "09cc02d806cca8928088fc95ced259e0f50340de28b0a72872ef41966b94e312",
+      "metadata": "data/msmarco_validation_bm25_top12.metadata.json",
+      "candidate_passages": 12
+    },
+    "web": {
+      "path": "data/truthfulqa.jsonl",
+      "sha256": "65f10a687fb117acf44799373d949d1a75e055078596893fc4f54835cdf6a09f",
+      "metadata": "data/truthfulqa.metadata.json"
+    }
+  },
+  "models": {
+    "llm": "meta-llama/Meta-Llama-3-8B",
+    "embedding": "BAAI/bge-large-en-v1.5",
+    "reranker": "BAAI/bge-reranker-large"
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4090 (24 GB)",
+    "llm_instances": 2,
+    "embed_instances": 3,
+    "rerank_instances": 4,
+    "reranker_device": "cpu",
+    "rerank_cpu_threads": 24,
+    "vector_instances": 3,
+    "vector_backend": "pgvector"
+  },
+  "workloads": [
+    "rag_rerank",
+    "rag",
+    "web_search",
+    "mixed"
+  ],
+  "concurrency": [
+    6,
+    30,
+    100,
+    300
+  ],
+  "duplicate_rate": 0.14,
+  "arrival_mode": "window",
+  "arrival_window_s": 15.0,
+  "llm_max_sessions": 5,
+  "max_model_len": 2048,
+  "max_tokens": 190,
+  "decode_quantum": 19,
+  "max_splits": 5,
+  "fixed_splits": 2,
+  "max_passage_chars": 260,
+  "search_provider": "auto",
+  "search_latency_s": 0.25,
+  "api_qps_limit": 1.65,
+  "scheduler": {
+    "alpha": 1.0,
+    "gamma": 0.3,
+    "delta": 0.5,
+    "rho": 0.2,
+    "eta": 0.5,
+    "max_query_wait_s": 25.0
+  },
+  "runner": "scripts/run_benchmark_suite.sh",
+  "reporter": "scripts/summarize_benchmark_suite.py"
+}

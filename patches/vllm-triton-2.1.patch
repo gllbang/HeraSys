@@ -1,0 +1,81 @@
+--- a/vllm/model_executor/layers/context_attention.py
++++ b/vllm/model_executor/layers/context_attention.py
+@@ -191,7 +191,7 @@
+                 k = k_load
+ 
+             qk = tl.zeros([BLOCK_M, BLOCK_N], dtype=tl.float32)  # [M,N]
+-            qk = tl.dot(q, k, acc=qk, input_precision=IN_PRECISION)
++            qk += tl.dot(q, k)
+             qk = tl.where((start_n + offs_n[None, :]) < cur_batch_ctx_len, qk,
+                           float("-inf"))
+             qk *= sm_scale
+@@ -239,7 +239,7 @@
+                 v = v_load
+             p = p.to(v.dtype)
+ 
+-            acc = tl.dot(p, v, acc=acc, input_precision=IN_PRECISION)
++            acc += tl.dot(p, v)
+             # # update m_i and l_i
+             l_i = l_i_new
+             m_i = m_i_new
+@@ -265,7 +265,7 @@
+                         other=0.0)
+ 
+             qk = tl.zeros([BLOCK_M, BLOCK_N], dtype=tl.float32)
+-            qk = tl.dot(q, k, acc=qk, input_precision=IN_PRECISION)
++            qk += tl.dot(q, k)
+             qk *= sm_scale
+             # apply causal mask
+             qk = tl.where(offs_m[:, None] >= (start_n + offs_n[None, :]), qk,
+@@ -299,7 +299,7 @@
+                         other=0.0)
+             p = p.to(v.dtype)
+ 
+-            acc = tl.dot(p, v, acc=acc, input_precision=IN_PRECISION)
++            acc += tl.dot(p, v)
+             # update m_i and l_i
+             l_i = l_i_new
+             m_i = m_i_new
+@@ -634,7 +634,7 @@
+                 k = k_load
+ 
+             qk = tl.zeros([BLOCK_M, BLOCK_N], dtype=tl.float32)
+-            qk = tl.dot(q, k, acc=qk, input_precision=IN_PRECISION)
++            qk += tl.dot(q, k)
+             qk = tl.where((start_n + offs_n[None, :]) < cur_batch_ctx_len, qk,
+                           float("-inf"))
+             qk *= sm_scale
+@@ -674,7 +674,7 @@
+                 v = v_load
+             p = p.to(v.dtype)
+ 
+-            acc = tl.dot(p, v, acc=acc, input_precision='ieee')
++            acc += tl.dot(p, v)
+             # update m_i and l_i
+             l_i = l_i_new
+             m_i = m_i_new
+@@ -709,7 +709,7 @@
+                         other=0.0)
+ 
+             qk = tl.zeros([BLOCK_M, BLOCK_N], dtype=tl.float32)
+-            qk = tl.dot(q, k, acc=qk, input_precision='ieee')
++            qk += tl.dot(q, k)
+             qk *= sm_scale
+             qk = tl.where(offs_m[:, None] >= (start_n + offs_n[None, :]), qk,
+                           float("-inf"))
+@@ -747,7 +747,7 @@
+                         other=0.0)
+             p = p.to(v.dtype)
+ 
+-            acc = tl.dot(p, v, acc=acc, input_precision='ieee')
++            acc += tl.dot(p, v)
+             # update m_i and l_i
+             l_i = l_i_new
+             m_i = m_i_new
+@@ -941,4 +941,4 @@
+             num_warps=NUM_WARPS,
+             num_stages=1,
+         )
+-        return
+\ No newline at end of file
++        return
